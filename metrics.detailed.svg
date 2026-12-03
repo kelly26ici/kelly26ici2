@@ -15,7 +15,7 @@
                 </h2>
             </section>
             <div class="column largeable">
-                <h3>On Rexkelly's repositories</h3>
+                <h3>On Rex kelly's repositories</h3>
                 <div class="row fill-width">
                     <section class="column">
                         <h3 class="no-margin-top">Issues</h3>
@@ -188,7 +188,7 @@
                 </div>
             </div>
             <div class="column largeable">
-                <h3>Created by Rexkelly</h3>
+                <h3>Created by Rex kelly</h3>
                 <div class="row fill-width">
                     <section class="column">
                         <h3 class="no-margin-top">Issues</h3>
@@ -387,7 +387,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 2 Dec 2026, 06:05:34 (timezone Africa/Nairobi) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 3 Dec 2026, 10:51:33 (timezone Africa/Nairobi) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
